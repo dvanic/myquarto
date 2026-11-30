@@ -4,19 +4,29 @@ image: fig/Darya1.JPG
 about:
   template: solana
   links:
+    - icon: linkedin
+      href: https://www.linkedin.com/in/daryavanichkina
     - icon: github
       href: https://github.com/dvanic
     - icon: twitter
       href: https://twitter.com/dvanichkina
-    - icon: linkedin
-      href: https://www.linkedin.com/in/daryavanichkina
 
 ---
 
-Hi! I'm Darya, a Data Scientist & Professional Educator. I work at the University of Sydney's [Informatics Hub](https://informatics.sydney.edu.au) as a data science consultant, supporting researchers from across the university by solving their big (and not-so-big) data problems. I also coordinate SIH's data science training program, where I mentor staff in best teaching practices, develop and deliver advanced analytics training for researchers.
+Hi! I'm Darya. I lead the Data Science & AI (DSAI) group at the University of Sydney's [Sydney Informatics Hub](https://www.sydney.edu.au/research/facilities/sydney-informatics-hub.html) (SIH). My team helps researchers across the University use data science, machine learning and AI on their research problems, and I work to make the University's adoption of AI safe, responsible and *useful*. That includes being clear about when AI is not the right tool.
 
-I'm passionate about using data to understand the world, and love solving real problems using data science, machine learning, statistics and high-performance/cloud computing. I've had a lot of amazing opportunities in my life, and my way of giving back to the universe for them is to train and teach.
+Most of my work falls into five areas:
 
-I’m proud to be a [Carpentries](carpentries.org/) Instructor and Trainer and have been a maintainer and mentor in the past. I'm also an [RStudio certified trainer](https://education.rstudio.com/trainers/); reach out to me [here](https://daryavanichkina.com/contact/) if you're interested in custom corporate training.
+- **AI for research.** My team designs and leads SIH's Generative AI training program, which has reached 3,000+ researchers since it launched in May 2025 and won a Research Portfolio Shine Innovation Award. I contribute to the University's AI strategy and governance, and was designated a University Responsible AI Champion in 2026.
+- **Applied projects.** I oversee a portfolio of data science, machine learning and AI projects across health, veterinary science, ecology and social science, including clinical-trial adherence analytics, gambling-harm machine learning, dementia detection and secure transcription of protected research data. Together these add up to 50+ consultations a year.
+- **Making the case with evidence.** I lead analyses that quantify the return on research infrastructure. One example: researchers who used the University's HPC generated around 6x the research income of those who didn't. Senior leadership has used that evidence in funding decisions.
+- **People.** I invest in my team deliberately. I match work to each person's strengths and growth areas, hold a high bar for excellence while keeping workloads sustainable, and make it safe to speak up.
+- **The wider sector.** I'm active in the Australasian eResearch community, presenting and convening panels at eResearch Australasia, the ARDC Skills Summit, ADSN and ARCOS, and working with partners such as ARDC, QCIF, Intersect and Australian BioCommons.
 
-I spent over a decade as a biomedical scientist before joining the "dark side". I hold a PhD in Genomics and Bioinformatics from the University of Queensland, where I investigated novel ncRNA transcription in human and mouse stem cell and nervous system development. I've also done a PostDoc at the Centenary Institute, investigating alternative splicing dynamics and regulation. You can have a look at my papers [here](https://www.ncbi.nlm.nih.gov/pubmed/?term=Vanichkina+D%5BAuthor%5D).
+## How I got here
+
+Before taking on the DSAI group in November 2023, I was SIH's Data Science Training Lead (2018–2023). I built the Hub's data science training program from scratch, grew attendance by around 200% and delivered hands-on data science projects for researchers. I was also seconded as Data Science Group Lead in 2019–20.
+
+I spent over a decade as a biomedical scientist before joining the "dark side". I hold a PhD in Genomics and Bioinformatics from the University of Queensland, where I investigated novel ncRNA transcription in human and mouse stem cell and nervous system development. I then did a postdoc at the Centenary Institute, investigating alternative splicing dynamics and regulation. You can have a look at my papers [here](https://www.ncbi.nlm.nih.gov/pubmed/?term=Vanichkina+D%5BAuthor%5D).
+
+Teaching is still close to my heart: I'm a Senior Fellow of the UK Higher Education Academy (SFHEA).

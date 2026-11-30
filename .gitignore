@@ -1,3 +1,5 @@
 /.quarto/
 /_site/
 *.icloud
+
+**/*.quarto_ipynb

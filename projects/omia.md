@@ -26,7 +26,8 @@ image: ../fig/2111_omia.jpg
 
 ## Outcome
 
-- Records have been standardised (last bugfixes happening now) and will be part of the next EVA release.
+- Records were standardised for integration into EVA.
+- The project was subsequently named a finalist for the inaugural [ARDC Eureka Prize for Excellence in Data Platforms](https://ardc.edu.au/article/finalists-announced-for-2026-ardc-eureka-prize-for-data-platforms/) (2026).
 
 
 ## Links

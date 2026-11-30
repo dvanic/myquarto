@@ -2,18 +2,27 @@
 title: Training
 ---
 
-I am a [Senior Fellow of the UK Higher Education Academy (SFHEA)](https://www.advance-he.ac.uk/fellowship/senior-fellowship) & a [Carpentries Instructor trainer](carpentries.org/trainers/).
+I am a [Senior Fellow of the UK Higher Education Academy (SFHEA)](https://www.advance-he.ac.uk/fellowship/senior-fellowship).
 
-## RStudio Certified training 
+## Generative AI for research
 
-I am an [RStudio Certified Instructor](https://education.rstudio.com/trainers/) with 6+ experience in developing and delivering training commercially and at Go8 Universities in Australia. If you are interested in commercial data science training using R or Python, please reach out via email at d.vanichkina at gmail dot com. My ABN is 14 264 195 525. 
+My team designs and leads the Sydney Informatics Hub's Generative AI training program, a pathway covering AI fundamentals, prompting and the responsible, ethical use of AI in research. Since its launch in May 2025 it has reached 3,000+ attendees, including 1,500+ across 26 courses in its first year. The program received a 2025 Research Portfolio Shine Innovation Award and a Vice-Chancellor's Award nomination ([news story](https://www.sydney.edu.au/news-opinion/news/2025/11/04/sydney-informatics-hub-unlocks-generative-ai-for-research.html)).
 
-## Professional experience
+## Building a training program
 
-I have developed and delivered a wide range of training:
+As SIH's Data Science Training Lead (2018–2023), I established the Hub's data science training program and standardised training activities and reporting across four previously ad-hoc teams, which made training performance measurable for the first time. I grew attendance by around 200% while reducing staff-hours per attendee, and extended the program to fee-for-service industry delivery and a Business School Data Science Summer School.
+
+## Commercial training
+
+I am an [RStudio Certified Instructor](https://education.rstudio.com/trainers/) with 10+ years of experience developing and delivering training commercially and at Go8 universities in Australia. If you are interested in commercial data science training using R or Python, please reach out via email at d.vanichkina at gmail dot com.
+
+## Training I've developed and/or delivered
 
 |Date |Organisation                               |Details                                                                                                                                                                                                                                                   |
 |:----|:------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|2026 |Australia Awards Fellowships Program (DFAT-funded) |Generative AI for research, for Pacific health researchers |
+|2025 |Kolling Institute & Royal North Shore Hospital |Foundations of Generative AI |
+|2025–|Sydney Informatics Hub |Generative AI training program: AI fundamentals, prompting and responsible use (3,000+ attendees since May 2025) |
 |2022 |Sydney Quantum Academy | Contribution to developing [Intro git](https://github.com/Sydney-Informatics-Hub/intro-git) and [Parallel Python](https://github.com/Sydney-Informatics-Hub/ParallelPython) |                                                                                                                                                           
 |2022 |Petroleum Exploration Society of Australia |Python for Geosciences (online, attendees from Santos, BHP, Origin, Beach Energy etc)                                                                                                                                                                     |
 |2022 |New Quarto-based SIH training template | [SIH Quarto training template](https://github.com/Sydney-Informatics-Hub/training-template)                                                                                                                                                                     |

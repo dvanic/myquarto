@@ -5,7 +5,7 @@ project:
 website:
   title: "Darya Vanichkina"
   site-url: https://daryavanichkina.com/
-  description: "Darya Vanichkina's blog"
+  description: "Darya Vanichkina: Data Science & AI Group Lead at the University of Sydney's Sydney Informatics Hub"
   google-analytics: "UA-54373354-1"
   open-graph: true
   
@@ -15,29 +15,20 @@ website:
     right:
       - href: about.html
         text: "About"
-      - href: projects.html
-        text: "Projects"
       - href: training.html
         text: "Training"
       - href: talks.html
         text: "Talks"
-      - href: cv.html
-        text: "CV"
       - href: contact.html
         text: "Contact"
-      - text: "Blog"
-        menu:
-          - text: "Posts"
-            href: posts.html
-          - text: "RSS feed"
-            href: posts.xml
       - icon: github
         href: https://github.com/dvanic
 format:
   html:
     theme:
-      light: [flatly, styles.scss]
-      dark:  [darkly, styles.scss]
+      light: flatly
+      dark: darkly
+    css: styles.css
 
 
 
