@@ -5,8 +5,6 @@ date: '2019-03-29'
 slug: 2019-moving-to-hugo
 categories:
   - Other
-categories:
-  - other
 description: ''
 externalLink: ''
 series: []

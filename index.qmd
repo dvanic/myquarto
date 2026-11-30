@@ -4,14 +4,28 @@ about:
   template: jolla
   image-width: 50%
   links:
+    - icon: linkedin
+      href: https://www.linkedin.com/in/daryavanichkina
     - icon: github
       href: https://github.com/dvanic
     - icon: twitter
       href: https://twitter.com/dvanichkina
-    - icon: linkedin
-      href: https://www.linkedin.com/in/daryavanichkina
 ---
 
 # Darya Vanichkina PhD SFHEA
-# Data Scientist & Professional Educator
 
+## Data Science & AI Group Lead
+
+[Sydney Informatics Hub, The University of Sydney]{.lead}
+
+::: {.home-intro}
+I lead a team of data scientists helping researchers use data science, machine learning and AI to tackle real problems, and I work to make the University's adoption of AI safe, responsible and *useful*.
+
+#### Recent highlights
+
+- **2026:** Finalist for the inaugural [ARDC Eureka Prize for Excellence in Data Platforms](https://ardc.edu.au/article/finalists-announced-for-2026-ardc-eureka-prize-for-data-platforms/), for the OMIA project
+- **2026:** University-designated Responsible AI Champion
+- **2025:** Research Portfolio Shine Innovation Award and Vice-Chancellor's Award nomination for our Generative AI training program, which has reached 3,000+ researchers since May 2025 ([news story](https://www.sydney.edu.au/news-opinion/news/2025/11/04/sydney-informatics-hub-unlocks-generative-ai-for-research.html))
+:::
+
+[About me](about.qmd){.btn .btn-primary} [LinkedIn](https://www.linkedin.com/in/daryavanichkina){.btn .btn-outline-primary} [Talks](talks.md){.btn .btn-outline-primary}

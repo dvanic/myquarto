@@ -1,1 +1,15 @@
 /* css styles */
+
+/* Homepage: keep the intro and highlights readable inside the centred jolla layout */
+.home-intro {
+  max-width: 40rem;
+  margin: 1.5rem auto;
+}
+
+.home-intro h4 {
+  margin-top: 1.5rem;
+}
+
+.home-intro ul {
+  text-align: left;
+}

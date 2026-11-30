@@ -35,6 +35,7 @@ image: ../fig/2111_corpus.jpg
 
 ## Outcomes
 
+- The analyses contributed to two academic publications and were incorporated into national text-analytics platforms (ATAP and LDaCA).
 - Multiple variants of the clean corpus were prepared for use by the client, who carried out their own investigation using a series of GUI tools.
 - The corpus manual has been published [here](https://github.com/Sydney-Informatics-Hub/obesitycorpus).
 - The Australian corpus comparison has been submitted for publication [code here](https://sydney-informatics-hub.github.io/PIPE-3034-obesity2/).
